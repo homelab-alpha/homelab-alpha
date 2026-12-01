@@ -65,6 +65,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - chore(renovate): ignore bot and owner commits [ab112a2](https://github.com/homelab-alpha/homelab-alpha/commit/ab112a2b5a8e1e43a9056571fd91f8069a0c0aef) by [@homelab-alpha](https://github.com/homelab-alpha)
 - ci(release): tag version commit, fix mentions [f8a13ca](https://github.com/homelab-alpha/homelab-alpha/commit/f8a13cab03be32f8e4a8771d602a0f73d6036067) by [@homelab-alpha](https://github.com/homelab-alpha)
 - docs(policy): fix timeout-minutes indentation [35c1253](https://github.com/homelab-alpha/homelab-alpha/commit/35c125346807b0ecc52f4a3d0b6abc79f6563851) by [@homelab-alpha](https://github.com/homelab-alpha)
+- docs: record the Kairos card checks [a51ec5e](https://github.com/homelab-alpha/homelab-alpha/commit/a51ec5ec4feb284b741d7aff434c5ae805cf6721) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Deprecated
 
@@ -84,6 +85,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - fix(readme): show the motto after the listing [789376f](https://github.com/homelab-alpha/homelab-alpha/commit/789376fc00e5c2a08b0065fd6ac3d2569dde34cc) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(profile): improve alt text and add text view [ec0ec27](https://github.com/homelab-alpha/homelab-alpha/commit/ec0ec2748ec5a79a6be10a2d8bffb57a9f1ac71e) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(profile): move text version link to bottom [a759d28](https://github.com/homelab-alpha/homelab-alpha/commit/a759d28752d77639836afbc117566a5eb8f203f4) by [@homelab-alpha](https://github.com/homelab-alpha)
+- fix(deps): sync the lockfile with glob 15 [f1a1ec9](https://github.com/homelab-alpha/homelab-alpha/commit/f1a1ec93d8e0d4966fed16f3a5197d994c64165a) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Security
 
