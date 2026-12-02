@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - feat(stats): show generation time as last login [b6b4dc8](https://github.com/homelab-alpha/homelab-alpha/commit/b6b4dc8ba76d3410dc6778ddd00a99903430a3f1) by [@homelab-alpha](https://github.com/homelab-alpha)
 - feat(stats): add the conventional commits gist [b27c3a1](https://github.com/homelab-alpha/homelab-alpha/commit/b27c3a160076a64c48ee2c182787ac966fb00eaa) by [@homelab-alpha](https://github.com/homelab-alpha)
 - feat(github): add accessibility checks [e35cd56](https://github.com/homelab-alpha/homelab-alpha/commit/e35cd56b66ca008865ae838f738ca63231dd8039) by [@homelab-alpha](https://github.com/homelab-alpha)
+- feat(ci): add yearly copyright year update [5bd7e66](https://github.com/homelab-alpha/homelab-alpha/commit/5bd7e66238bd66c8645e5795f3e5dee860b18aaa) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Changed
 
