@@ -63,7 +63,8 @@ export const config = {
   // that looks like a link.
   footer: [
     {
-      text: "© Homelab-Alpha 2024.",
+      // The year of the run; the workflow runs every day, so it changes on 1 January.
+      text: `© Homelab-Alpha ${new Date().getUTCFullYear()}.`,
       link: "Homelab-Alpha",
       url: "https://homelab-alpha.nl",
       label: "Go to the Homelab-Alpha homepage",
