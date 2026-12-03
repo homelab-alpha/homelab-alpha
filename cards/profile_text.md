@@ -1,6 +1,6 @@
 # Homelab-Alpha profile
 
-Last login: Thu Dec  3 08:53:50 2026 from 192.168.1.2
+Last login: Thu Dec  3 10:39:02 2026 from 192.168.1.2
 
 \$ whoami GJS
 
@@ -32,7 +32,7 @@ Last login: Thu Dec  3 08:53:50 2026 from 192.168.1.2
 
 \$ cd ../activity
 
-\$ gh stats --user homelab-alpha --year 2026 Total Stars Earned 30. Total Commits (2026) 2,688. Total PRs 843. Total Issues 21. Contributed to (last year) 4. Current streak 133 weeks. Longest streak 133 weeks. Languages: JavaScript 54%, Shell 22%, SCSS 10%, HTML 7%, Blade 5%, PHP 2%.
+\$ gh stats --user homelab-alpha --year 2026 Total Stars Earned 30. Total Commits (2026) 2,691. Total PRs 846. Total Issues 21. Contributed to (last year) 4. Current streak 133 weeks. Longest streak 133 weeks. Languages: JavaScript 54%, Shell 22%, SCSS 10%, HTML 7%, Blade 5%, PHP 2%.
 
 \$ cd ../skills
 
@@ -72,7 +72,7 @@ Last login: Thu Dec  3 08:53:50 2026 from 192.168.1.2
 
 \$ cat -n notes.txt 1 I'm always open to contributing to open-source projects. Feel free to reach out! 2 Having issues with one of my repositories? Don't hesitate to ask for help! 3 Follow me for more exciting projects and updates! 4 Remember to enjoy the process and have fun along the way!
 
-\$ less DISCLAIMER Disclaimer. The content on the Homelab-Alpha website and Homelab-Alpha GitHub repositories is based on my personal experience and is provided "as-is." Use it at your own discretion and risk. For further details, please refer to the following sections in the repository: README, CODE OF CONDUCT, CONTRIBUTING, CODE STYLE AND STANDARDS GUIDES, SECURITY, and LICENSE.
+\$ less DISCLAIMER Disclaimer. The content on the Homelab-Alpha website and Homelab-Alpha GitHub repositories is based on my personal experience and is provided "as-is." Use it at your own discretion and risk. For further details, please refer to the following documents in each repository: About the project: README, ROADMAP, and CHANGELOG. Community: CODE OF CONDUCT, CONTRIBUTING, CONTRIBUTORS, GOVERNANCE, MAINTAINERS, and SUPPORT. Standards and policies: the CODE STYLE AND STANDARDS GUIDES and the policies in .github/policies/, such as the AI contribution policy and the review process. Legal and security: SECURITY, TERMS OF SERVICE, LICENSE, and NOTICE.
 
 \$ cat LICENSE
 
