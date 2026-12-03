@@ -184,7 +184,7 @@ export const config = {
   // Disclaimer shown at the bottom of the session.
   disclaimer: {
     title: "Disclaimer.",
-    text: 'The content on the Homelab-Alpha website and Homelab-Alpha GitHub repositories is based on my personal experience and is provided "as-is." Use it at your own discretion and risk. For further details, please refer to the following sections in the repository: README, CODE OF CONDUCT, CONTRIBUTING, CODE STYLE AND STANDARDS GUIDES, SECURITY, and LICENSE.',
+    text: 'The content on the Homelab-Alpha website and Homelab-Alpha GitHub repositories is based on my personal experience and is provided "as-is." Use it at your own discretion and risk. For further details, please refer to the following documents in each repository: About the project: README, ROADMAP, and CHANGELOG. Community: CODE OF CONDUCT, CONTRIBUTING, CONTRIBUTORS, GOVERNANCE, MAINTAINERS, and SUPPORT. Standards and policies: the CODE STYLE AND STANDARDS GUIDES and the policies in .github/policies/, such as the AI contribution policy and the review process. Legal and security: SECURITY, TERMS OF SERVICE, LICENSE, and NOTICE.',
   },
 };
 
