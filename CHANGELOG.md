@@ -69,6 +69,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - docs(policy): fix timeout-minutes indentation [35c1253](https://github.com/homelab-alpha/homelab-alpha/commit/35c125346807b0ecc52f4a3d0b6abc79f6563851) by [@homelab-alpha](https://github.com/homelab-alpha)
 - docs: record the Kairos card checks [a51ec5e](https://github.com/homelab-alpha/homelab-alpha/commit/a51ec5ec4feb284b741d7aff434c5ae805cf6721) by [@homelab-alpha](https://github.com/homelab-alpha)
 - docs(profile): update disclaimer text [1d14809](https://github.com/homelab-alpha/homelab-alpha/commit/1d148091a4fe8415ad553e432a1d0b8d2ee6047d) by [@homelab-alpha](https://github.com/homelab-alpha)
+- chore: sync code comments from blueprint [1b43672](https://github.com/homelab-alpha/homelab-alpha/commit/1b436729b3ec6695649036080c0051c844cd5a01) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Deprecated
 
@@ -89,6 +90,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - fix(profile): improve alt text and add text view [ec0ec27](https://github.com/homelab-alpha/homelab-alpha/commit/ec0ec2748ec5a79a6be10a2d8bffb57a9f1ac71e) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(profile): move text version link to bottom [a759d28](https://github.com/homelab-alpha/homelab-alpha/commit/a759d28752d77639836afbc117566a5eb8f203f4) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(deps): sync the lockfile with glob 15 [f1a1ec9](https://github.com/homelab-alpha/homelab-alpha/commit/f1a1ec93d8e0d4966fed16f3a5197d994c64165a) by [@homelab-alpha](https://github.com/homelab-alpha)
+- fix(stats-cards): remove duplicate vim and less [9f34c73](https://github.com/homelab-alpha/homelab-alpha/commit/9f34c73526198331f4496eba7acd25a9992de9f5) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Security
 
