@@ -70,6 +70,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - docs: record the Kairos card checks [a51ec5e](https://github.com/homelab-alpha/homelab-alpha/commit/a51ec5ec4feb284b741d7aff434c5ae805cf6721) by [@homelab-alpha](https://github.com/homelab-alpha)
 - docs(profile): update disclaimer text [1d14809](https://github.com/homelab-alpha/homelab-alpha/commit/1d148091a4fe8415ad553e432a1d0b8d2ee6047d) by [@homelab-alpha](https://github.com/homelab-alpha)
 - chore: sync code comments from blueprint [1b43672](https://github.com/homelab-alpha/homelab-alpha/commit/1b436729b3ec6695649036080c0051c844cd5a01) by [@homelab-alpha](https://github.com/homelab-alpha)
+- chore(workflow): sync release and changelog [bd371aa](https://github.com/homelab-alpha/homelab-alpha/commit/bd371aa2149a3716a1dbd01789fe53e2eeadf625) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Deprecated
 
