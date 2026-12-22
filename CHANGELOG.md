@@ -72,6 +72,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - docs(profile): update disclaimer text [1d14809](https://github.com/homelab-alpha/homelab-alpha/commit/1d148091a4fe8415ad553e432a1d0b8d2ee6047d) by [@homelab-alpha](https://github.com/homelab-alpha)
 - chore: sync code comments from blueprint [1b43672](https://github.com/homelab-alpha/homelab-alpha/commit/1b436729b3ec6695649036080c0051c844cd5a01) by [@homelab-alpha](https://github.com/homelab-alpha)
 - chore(workflow): sync release and changelog [bd371aa](https://github.com/homelab-alpha/homelab-alpha/commit/bd371aa2149a3716a1dbd01789fe53e2eeadf625) by [@homelab-alpha](https://github.com/homelab-alpha)
+- build(node): move dev tooling to Node.js 26 LTS [422fda9](https://github.com/homelab-alpha/homelab-alpha/commit/422fda982440af8144817066d5b698a6af9e973b) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Deprecated
 
@@ -93,6 +94,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - fix(profile): move text version link to bottom [a759d28](https://github.com/homelab-alpha/homelab-alpha/commit/a759d28752d77639836afbc117566a5eb8f203f4) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(deps): sync the lockfile with glob 15 [f1a1ec9](https://github.com/homelab-alpha/homelab-alpha/commit/f1a1ec93d8e0d4966fed16f3a5197d994c64165a) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(stats-cards): remove duplicate vim and less [9f34c73](https://github.com/homelab-alpha/homelab-alpha/commit/9f34c73526198331f4496eba7acd25a9992de9f5) by [@homelab-alpha](https://github.com/homelab-alpha)
+- fix(renovate): prevent broken npm lockfiles [6dd1d8d](https://github.com/homelab-alpha/homelab-alpha/commit/6dd1d8d3a224f98b1cae32c36e399137c21d61d6) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Security
 
