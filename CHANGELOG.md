@@ -73,6 +73,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - chore: sync code comments from blueprint [1b43672](https://github.com/homelab-alpha/homelab-alpha/commit/1b436729b3ec6695649036080c0051c844cd5a01) by [@homelab-alpha](https://github.com/homelab-alpha)
 - chore(workflow): sync release and changelog [bd371aa](https://github.com/homelab-alpha/homelab-alpha/commit/bd371aa2149a3716a1dbd01789fe53e2eeadf625) by [@homelab-alpha](https://github.com/homelab-alpha)
 - build(node): move dev tooling to Node.js 26 LTS [422fda9](https://github.com/homelab-alpha/homelab-alpha/commit/422fda982440af8144817066d5b698a6af9e973b) by [@homelab-alpha](https://github.com/homelab-alpha)
+- docs: sync documentation with the code [5fd9b71](https://github.com/homelab-alpha/homelab-alpha/commit/5fd9b716cec7f5241a598c942fc0cb936eb06f58) by [@homelab-alpha](https://github.com/homelab-alpha)
+- ci(stats-cards): set permissions per job [bdfa448](https://github.com/homelab-alpha/homelab-alpha/commit/bdfa4489250af288be3e20d1d6362064f7331e5d) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Deprecated
 
