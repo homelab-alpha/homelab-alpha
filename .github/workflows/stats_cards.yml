@@ -14,8 +14,8 @@ on:
 
   workflow_dispatch:
 
-permissions:
-  contents: write
+# No permission for the workflow as a whole. Each job asks for what it needs.
+permissions: {}
 
 concurrency:
   group: stats-cards-${{ github.repository }}
@@ -26,6 +26,9 @@ jobs:
     name: 📊 Generate and publish cards
     runs-on: ubuntu-26.04
     timeout-minutes: 10
+
+    permissions:
+      contents: write # Publish the cards to the stats branch.
 
     env:
       # Publishes the cards to the stats branch.
