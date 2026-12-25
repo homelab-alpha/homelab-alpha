@@ -97,6 +97,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - fix(deps): sync the lockfile with glob 15 [f1a1ec9](https://github.com/homelab-alpha/homelab-alpha/commit/f1a1ec93d8e0d4966fed16f3a5197d994c64165a) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(stats-cards): remove duplicate vim and less [9f34c73](https://github.com/homelab-alpha/homelab-alpha/commit/9f34c73526198331f4496eba7acd25a9992de9f5) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(renovate): prevent broken npm lockfiles [6dd1d8d](https://github.com/homelab-alpha/homelab-alpha/commit/6dd1d8d3a224f98b1cae32c36e399137c21d61d6) by [@homelab-alpha](https://github.com/homelab-alpha)
+- fix(workflows): keep PRs open, check dev branches [eda67a2](https://github.com/homelab-alpha/homelab-alpha/commit/eda67a27ac46b371c4b5c52256c81e61bd0f390d) by [@homelab-alpha](https://github.com/homelab-alpha)
+- fix(workflows): repair workflows and docs [2371bcb](https://github.com/homelab-alpha/homelab-alpha/commit/2371bcbf35263f3ab4c3be0383da82131858bc17) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Security
 
