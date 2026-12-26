@@ -75,6 +75,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - build(node): move dev tooling to Node.js 26 LTS [422fda9](https://github.com/homelab-alpha/homelab-alpha/commit/422fda982440af8144817066d5b698a6af9e973b) by [@homelab-alpha](https://github.com/homelab-alpha)
 - docs: sync documentation with the code [5fd9b71](https://github.com/homelab-alpha/homelab-alpha/commit/5fd9b716cec7f5241a598c942fc0cb936eb06f58) by [@homelab-alpha](https://github.com/homelab-alpha)
 - ci(stats-cards): set permissions per job [bdfa448](https://github.com/homelab-alpha/homelab-alpha/commit/bdfa4489250af288be3e20d1d6362064f7331e5d) by [@homelab-alpha](https://github.com/homelab-alpha)
+- docs: correct outdated documentation [3583363](https://github.com/homelab-alpha/homelab-alpha/commit/3583363df6d67caf8287f1f35373b80dd449508d) by [@homelab-alpha](https://github.com/homelab-alpha)
+- docs: correct the remaining references [f2bd067](https://github.com/homelab-alpha/homelab-alpha/commit/f2bd0677ef7eaff7fa5158d96974a8dedceebf31) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Deprecated
 
@@ -99,6 +101,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - fix(renovate): prevent broken npm lockfiles [6dd1d8d](https://github.com/homelab-alpha/homelab-alpha/commit/6dd1d8d3a224f98b1cae32c36e399137c21d61d6) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(workflows): keep PRs open, check dev branches [eda67a2](https://github.com/homelab-alpha/homelab-alpha/commit/eda67a27ac46b371c4b5c52256c81e61bd0f390d) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(workflows): repair workflows and docs [2371bcb](https://github.com/homelab-alpha/homelab-alpha/commit/2371bcbf35263f3ab4c3be0383da82131858bc17) by [@homelab-alpha](https://github.com/homelab-alpha)
+- fix(workflows): support pull requests from forks [ecdf834](https://github.com/homelab-alpha/homelab-alpha/commit/ecdf83459b0a3f8fbcec8e3d7729efbcbf87d1a1) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Security
 
