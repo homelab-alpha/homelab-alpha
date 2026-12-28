@@ -1,6 +1,6 @@
 # Homelab-Alpha profile
 
-Last login: Mon Dec 28 12:30:21 2026 from 192.168.1.2
+Last login: Mon Dec 28 16:31:23 2026 from 192.168.1.2
 
 \$ whoami GJS
 
@@ -32,7 +32,7 @@ Last login: Mon Dec 28 12:30:21 2026 from 192.168.1.2
 
 \$ cd ../activity
 
-\$ gh stats --user homelab-alpha --year 2026 Total Stars Earned 33. Total Commits (2026) 2,292. Total PRs 1,110. Total Issues 22. Contributed to (last year) 3. Current streak 137 weeks. Longest streak 137 weeks. Languages: JavaScript 49%, Shell 16%, TypeScript 15%, HTML 9%, SCSS 8%, Blade 4%.
+\$ gh stats --user homelab-alpha --year 2026 Total Stars Earned 33. Total Commits (2026) 2,300. Total PRs 1,120. Total Issues 22. Contributed to (last year) 3. Current streak 137 weeks. Longest streak 137 weeks. Languages: JavaScript 50%, Shell 16%, TypeScript 14%, HTML 8%, SCSS 8%, Blade 4%.
 
 \$ cd ../skills
 
