@@ -102,6 +102,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - fix(workflows): keep PRs open, check dev branches [eda67a2](https://github.com/homelab-alpha/homelab-alpha/commit/eda67a27ac46b371c4b5c52256c81e61bd0f390d) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(workflows): repair workflows and docs [2371bcb](https://github.com/homelab-alpha/homelab-alpha/commit/2371bcbf35263f3ab4c3be0383da82131858bc17) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(workflows): support pull requests from forks [ecdf834](https://github.com/homelab-alpha/homelab-alpha/commit/ecdf83459b0a3f8fbcec8e3d7729efbcbf87d1a1) by [@homelab-alpha](https://github.com/homelab-alpha)
+- fix(deps): update js-yaml and Renovate config [4129fc2](https://github.com/homelab-alpha/homelab-alpha/commit/4129fc23ca448cde70af03ce6d08e11861303d11) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Security
 
